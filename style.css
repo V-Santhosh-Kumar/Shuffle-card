@@ -1,0 +1,62 @@
+.container{
+    margin-top: 50px;
+}
+.container  .inputCard{
+    display: flex;
+    flex-direction: column;
+    width: 400px ;
+    height: 400px;
+    column-gap: 20px;
+    box-shadow: 0px 2px 4px;
+    margin-top: 30px;
+    border-radius: 10px;
+    margin-left: 40px;
+    background-image : url(https://wallpapercave.com/wp/wp11410778.jpg);
+    background-size: 400px 400px ;
+}
+
+.inputCard .card-body{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    justify-content: center;
+    align-items: center ;
+}
+
+.inputCard .card-body .colorBox{
+    width: 100px;
+    height: 70px;
+    border-radius: 10px;
+    border-color: black;
+}
+
+.container  .outputCard{
+    display: flex;
+    flex-direction: column;
+    width: 600px ;
+    height: 600px;
+    column-gap: 20px;
+    box-shadow: 0px 2px 4px;
+    margin-top: 30px;
+    border-radius: 10px;
+    margin-right: 40px  ;
+    overflow-y: auto ;
+}
+
+.container .cardbody-output{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 50px;
+}
+
+.outputCard header{
+    display: flex;
+    gap: 380px;
+    margin-top: 8px;
+   position: sticky;
+   border-bottom: 2px solid black;
+}
+
+
+
